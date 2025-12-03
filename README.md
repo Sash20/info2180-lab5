@@ -1,2 +1,2 @@
 # info2180-lab5
-lab 5 for info2180
+This is Lab 5 for Sashoy Morris on PHP and MySQL
