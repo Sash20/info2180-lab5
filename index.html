@@ -1,32 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
         <meta charset="utf-8">
 		<title>World Database Lookup</title>
 
-		<!-- you can modify this as needed or to your preference -->
+		<!-- Bootstrap CSS -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+		<!-- Custom CSS (optional) -->
 		<link href="world.css" type="text/css" rel="stylesheet" />
 
-		<!-- you write this -->
+		<!-- JavaScript for handling AJAX requests -->
 		<script src="world.js" type="text/javascript"></script>
 	</head>
 
 	<body>
-		<header>
+		<header class="bg-primary text-white text-center py-4">
 			<h1>World Database Lookup</h1>
 		</header>
 
-		<main>
-			<div id="controls">
-				<label for="country">Country:</label>
-				<input id="country" type="search" name="country" placeholder="Enter country name" />
-				<button id="lookup">Lookup</button>
+		<main class="container my-5">
+			<!-- Controls for search -->
+			<div id="controls" class="mb-4">
+				<label for="country" class="form-label">Country:</label>
+				<input id="country" type="search" name="country" class="form-control" placeholder="Enter country name" />
+				<div class="mt-2">
+					<button id="lookup" class="btn btn-success">Lookup Country</button>
+					<button id="lookup-cities" class="btn btn-info ms-2">Lookup Cities</button>  <!-- Lookup Cities button -->
+				</div>
 			</div>
-			
-			<div id="result">
-				<!-- countries will appear here -->
+
+			<!-- Results Section -->
+			<div id="result" class="mt-4">
+				<!-- The results (country or cities) will appear here -->
 			</div>
 		</main>
 
+		<!-- Bootstrap JS (bundle includes Popper.js) -->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 	</body>
 </html>
